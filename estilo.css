@@ -1,0 +1,28 @@
+.galeria{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-auto-rows: 200px;
+    gap: 1rem;
+
+}
+
+.galeria figure{margin: 0%;}
+.galeria img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+
+.destacado {grid-column: span 2; }
+.alta {grid-row: span 4;}
+
+body{
+    background-color: #a52a2a;
+    text-align: center;
+    justify-content: center;
+}
+
+@media screen {
+    min-width: 320px;
+    max-width: 767px;
+}
